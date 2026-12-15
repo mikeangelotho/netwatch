@@ -18,11 +18,11 @@ Why this model and configuration are optimal for continuous, low-load autonomous
 
 | Item | Verified Value |
 | --- | --- |
-| `llama-server` binary | `C:\Users\mdeez\AppData\Local\Microsoft\WinGet\Packages\ggml.llamacpp_Microsoft.Winget.Source_8wekyb3d8bbwe\llama-server.exe` |
+| `llama-server` binary | `%LOCALAPPDATA%\Microsoft\WinGet\Packages\ggml.llamacpp_Microsoft.Winget.Source_8wekyb3d8bbwe\llama-server.exe` |
 | `llama-server` version | `0.7.0-dev (build 11680, commit b797b9ca8)` (Clang 20.1.8, Windows x86_64) |
 | GPU backend | `Vulkan0: NVIDIA GeForce GTX 1070 (8281 MiB total)` |
 | Exact working `-hf` flag | `-hf bartowski/Qwen2.5-1.5B-Instruct-GGUF:Q4_K_M` |
-| Exact cached GGUF path | `C:\Users\mdeez\.cache\huggingface\hub\models--bartowski--Qwen2.5-1.5B-Instruct-GGUF\snapshots\9eadc66189c7641e1ddd226b8267a9119b2ce2d4\Qwen2.5-1.5B-Instruct-Q4_K_M.gguf` |
+| Exact cached GGUF path | `%USERPROFILE%\.cache\huggingface\hub\models--bartowski--Qwen2.5-1.5B-Instruct-GGUF\snapshots\9eadc66189c7641e1ddd226b8267a9119b2ce2d4\Qwen2.5-1.5B-Instruct-Q4_K_M.gguf` |
 | Cached GGUF size | `986,048,768` bytes (`940.37 MiB`) |
 | Warm-cache load time | `~3.1 s` to `GET http://127.0.0.1:11435/health` -> `200 OK {"status":"ok"}` |
 

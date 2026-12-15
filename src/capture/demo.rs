@@ -13,8 +13,8 @@ use crate::types::{
     Severity, TrafficEvent,
 };
 
-const LOCAL_IP: IpAddr = IpAddr::V4(Ipv4Addr::new(10, 0, 0, 165));
-const GATEWAY_IP: IpAddr = IpAddr::V4(Ipv4Addr::new(10, 0, 0, 1));
+const LOCAL_IP: IpAddr = IpAddr::V4(Ipv4Addr::new(192, 168, 1, 42));
+const GATEWAY_IP: IpAddr = IpAddr::V4(Ipv4Addr::new(192, 168, 1, 1));
 
 /// Spawns a deterministic, realistic synthetic network traffic & error generator for `--demo` mode.
 ///
@@ -34,13 +34,13 @@ pub fn spawn_demo_generator(tx: mpsc::Sender<CaptureEvent>, shutdown: Arc<Atomic
             pid: 6288,
             name: "Code.exe".to_string(),
             exe_path: Some(
-                r"C:\Users\mdeez\AppData\Local\Programs\Microsoft VS Code\Code.exe".to_string(),
+                r"C:\Users\Analyst\AppData\Local\Programs\Microsoft VS Code\Code.exe".to_string(),
             ),
         };
         let proc_slack = ProcessInfo {
             pid: 7412,
             name: "slack.exe".to_string(),
-            exe_path: Some(r"C:\Users\mdeez\AppData\Local\slack\slack.exe".to_string()),
+            exe_path: Some(r"C:\Users\Analyst\AppData\Local\slack\slack.exe".to_string()),
         };
         let proc_svchost = ProcessInfo {
             pid: 1244,
@@ -50,7 +50,7 @@ pub fn spawn_demo_generator(tx: mpsc::Sender<CaptureEvent>, shutdown: Arc<Atomic
         let proc_temp_c2 = ProcessInfo {
             pid: 9418,
             name: "svc_update.exe".to_string(),
-            exe_path: Some(r"C:\Users\mdeez\AppData\Local\Temp\svc_update.exe".to_string()),
+            exe_path: Some(r"C:\Users\Analyst\AppData\Local\Temp\svc_update.exe".to_string()),
         };
         let proc_powershell = ProcessInfo {
             pid: 8832,
@@ -243,7 +243,7 @@ pub fn spawn_demo_generator(tx: mpsc::Sender<CaptureEvent>, shutdown: Arc<Atomic
             Some(22),
             None,
             None,
-            "TCP Xmas scan anomaly detected (FIN,PSH,URG) 198.51.100.77:40200 -> 10.0.0.165:22"
+            "TCP Xmas scan anomaly detected (FIN,PSH,URG) 198.51.100.77:40200 -> 192.168.1.42:22"
                 .to_string(),
         );
         emit_error(
