@@ -1,0 +1,26 @@
+# Rust build outputs
+/target/
+**/*.rs.bk
+*.pdb
+
+# Local machine Cargo toolchain overrides
+/.cargo/config.toml
+/.cargo/libs/
+
+# Runtime telemetry, audit logs, exports, and user settings
+/data/
+/exports/
+/dist/data/
+/dist/exports/
+/dist/netwatch-settings.json
+/dist/*.exe
+netwatch-settings.json
+*.jsonl
+*.tmp
+*.log
+
+# OS / IDE clutter
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
